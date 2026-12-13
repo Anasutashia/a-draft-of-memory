@@ -53,6 +53,7 @@ namespace Черновик_памяти
             parentNode.Nodes.Add(new TreeNode("ОРУЖИЕ И ТЕХНИКИ") { Tag = 100023 });
             parentNode.Nodes.Add(new TreeNode("ТИТУЛЫ") { Tag = 100024 });
             parentNode.Nodes.Add(new TreeNode("ЧУВСТВА") { Tag = 100025 });
+            parentNode.Nodes.Add(new TreeNode("КИТАЙСКИЙ КАЛЕНДАРЬ") { Tag = 100026 });
             TreeNode parentNode1 = new TreeNode("Слова из различных текстов") { Tag = 200000 };
             parentNode1.Nodes.Add(new TreeNode("1") { Tag = 200001 });
             parentNode1.Nodes.Add(new TreeNode("2") { Tag = 200002 });

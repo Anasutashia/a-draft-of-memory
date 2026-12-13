@@ -52,6 +52,7 @@ namespace Черновик_памяти
         private List<Question> questions35;
         private List<Question> questions36;
         private List<Question> questions37;
+        private List<Question> questions38;
 
         private int currentQuestionIndex = 0;
         private int score = 0;
@@ -1135,7 +1136,95 @@ namespace Черновик_памяти
                 new Question( "лень lǎn(лань)", "懒"),
 
 
-               }; 
+               };
+            questions38 = new List<Question>
+               {
+                // ===== ВРЕМЕНА СУТОК (12 часов) =====
+                new Question( "время Крысы (23:00-01:00) zǐ shí(цзы ши)",  "子时"),
+                new Question( "время Быка (01:00-03:00) chǒu shí(чоу ши)",  "丑时"),
+                new Question( "время Тигра (03:00-05:00) yín shí(инь ши)",  "寅时" ),
+                new Question( "время Кролика (05:00-07:00) mǎo shí(мао ши)",  "卯时"),
+                new Question( "время Дракона (07:00-09:00) chén shí(чэнь ши)",  "辰时"),
+                new Question( "время Змеи (09:00-11:00) sì shí(сы ши)",  "巳时"),
+                new Question( "время Лошади (11:00-13:00) wǔ shí(у ши)", "午时"),
+                new Question( "время Овцы (13:00-15:00) wèi shí(вэй ши)", "未时"),
+                new Question( "время Обезьяны (15:00-17:00) shēn shí(шэнь ши)","申时"),
+                new Question( "время Петуха (17:00-19:00) yǒu shí(ю ши)", "酉时"),
+                new Question( "время Собаки (19:00-21:00) xū shí(сюй ши)",  "戌时"),
+                new Question( "время Свиньи (21:00-23:00) hài shí(хай ши)",  "亥时"),
+
+                // ===== СЕЗОНЫ =====
+                new Question( "весна chūn(чунь)",  "春"),
+                new Question( "лето xià(ся)",  "夏"),
+                new Question( "осень qiū(цю)", "秋"),
+                new Question( "зима dōng(дун)",  "冬"),
+                new Question( "зимнее здоровье (сезонный уход) dōng jì yǎng shēng(дун цзи ян шэн)",  "冬季养生"),
+
+                // ===== ДАТЫ, ДНИ, МЕСЯЦЫ =====
+                new Question( "понедельник xīng qī yī(син ци и)",  "星期一"),
+                new Question( "шестой день месяца (лунного) chū liù(чу лю)",  "初六"),
+                new Question( "одиннадцатый месяц shí yī yuè(ши и юэ)",  "十一月"),
+                new Question( "большой месяц (30 дней) dà yuè(да юэ)",  "大月"),
+                new Question( "год лошади bǐng wǔ(бин у)",  "丙午"),
+
+                // ===== ТРАДИЦИОННЫЕ ПОНЯТИЯ КАЛЕНДАРЯ =====
+                new Question( "благоприятно, хорошо для... yí(и)",  "宜"),
+                new Question( "неблагоприятно, избегать jì(цзи)",  "忌"),
+                new Question( "благоприятный час (время удачи) jí shí(цзи ши)", "吉时"),
+                new Question( "знак зодиака (Стрелец и т.д.) zuò(цзо)","座"),
+                new Question( "гороскоп на день (8 иероглифов) bā zì(ба цзы)", "八字"),
+                new Question( "календарь, альманах huáng lì(хуан ли)",  "黄历" ),
+
+                // ===== ВРЕМЕННЫЕ ОТРЕЗКИ И ПРИРОДА =====
+                new Question( "рассвет, начало дня (03:00-05:00) líng chén(лин чэнь)",  "凌晨"),
+                new Question( "сумерки, вечер (перед закатом) huáng hūn(хуан хунь)",  "黄昏"),
+                new Question( "полночь bàn yè(бань е)",  "半夜"),
+                new Question( "солнцестояние (зимнее) dōng zhì(дун чжи)",  "冬至"),
+                // ===== 24 СЕЗОНА (ВЕСНА) =====
+                new Question( "начало весны lì chūn(ли чунь)", "立春"),
+                new Question( "дождевая вода yǔ shuǐ(юй шуй)",  "雨水"),
+                new Question( "пробуждение насекомых jīng zhé(цзин чжэ)",  "惊蛰"),
+                new Question( "весеннее равноденствие chūn fēn(чунь фэнь)",  "春分"),
+                new Question( "ясность и чистота qīng míng(цин мин)", "清明"),
+                new Question( "хлебные дожди gǔ yǔ(гу юй)",  "谷雨"),
+
+                // ===== 24 СЕЗОНА (ЛЕТО) =====
+                new Question( "начало лета lì xià(ли ся)",   "立夏"),
+                new Question( "малое изобилие xiǎo mǎn(сяо мань)",   "小满"),
+                new Question( "колошение хлебов máng zhòng(ман чжун)",   "芒种"),
+                new Question( "летнее солнцестояние xià zhì(ся чжи)",    "夏至" ),
+                new Question( "малая жара xiǎo shǔ(сяо шу)",   "小暑"),
+                new Question( "большая жара dà shǔ(да шу)",   "大暑"),
+
+                // ===== 24 СЕЗОНА (ОСЕНЬ) =====
+                new Question( "начало осени lì qiū(ли цю)",   "立秋"),
+                new Question( "конец жары chǔ shǔ(чу шу)",    "处暑"),
+                new Question( "белая роса bái lù(бай лу)",    "白露"),
+                new Question( "осеннее равноденствие qiū fēn(цю фэнь)",    "秋分" ),
+                new Question( "холодная роса hán lù(хань лу)",   "寒露"),
+                new Question( "выпадение инея shuāng jiàng(шуан цзян)",    "霜降"),
+
+                // ===== 24 СЕЗОНА (ЗИМА) =====
+                new Question( "начало зимы lì dōng(ли дун)",   "立冬"),
+                new Question( "малые снега xiǎo xuě(сяо сюэ)",    "小雪"),
+                new Question( "большие снега dà xuě(да сюэ)",    "大雪"),
+                new Question( "зимнее солнцестояние dōng zhì(дун чжи)",    "冬至" ),
+                new Question( "малая стужа xiǎo hán(сяо хань)",   "小寒"),
+                new Question( "большая стужа dà hán(да хань)",    "大寒"),
+
+                // ===== ПРАЗДНИКИ =====
+                new Question( "Праздник весны (Китайский Новый год) Chūn jié(чунь цзе)",   "春节"),
+                new Question( "Праздник фонарей Yuán xiāo jié(юань сяо цзе)",   "元宵节"),
+                new Question( "День поминовения усопших Qīng míng jié(цин мин цзе)",    "清明节"),
+                new Question( "Праздник драконьих лодок Duān wǔ jié(дуань у цзе)",   "端午节" ),
+                new Question( "Праздник влюбленных Qī xī jié(ци си цзе)",   "七夕节"),
+                new Question( "Праздник середины осени Zhōng qiū jié(чжун цю цзе)",    "中秋节"),
+                new Question( "Праздник двойной девятки Chóng yáng jié(чун ян цзе)",    "重阳节"),
+                new Question( "Канун Нового года Chú xī(чу си)",    "除夕" ),
+                new Question( "Национальный день Китая Guó qìng jié(го цин цзе)",   "国庆节"),
+
+
+               };
 
             if (_mainForm.FindNodeByTag(_mainForm.treeView1.Nodes, 100001).Checked)
             {
@@ -1284,6 +1373,10 @@ namespace Черновик_памяти
             if (_mainForm.FindNodeByTag(_mainForm.treeView1.Nodes, 200012).Checked)
             {
                 allquestions.AddRange(questions37);
+            }
+            if (_mainForm.FindNodeByTag(_mainForm.treeView1.Nodes, 100026).Checked)
+            {
+                allquestions.AddRange(questions38);
             }
 
             questions = new List<Question>(allquestions);
