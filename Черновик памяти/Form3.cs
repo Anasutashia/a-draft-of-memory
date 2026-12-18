@@ -53,6 +53,16 @@ namespace Черновик_памяти
         private List<Question> questions36;
         private List<Question> questions37;
         private List<Question> questions38;
+        private List<Question> questions39;
+        private List<Question> questions40;
+        private List<Question> questions41;
+        private List<Question> questions42;
+        private List<Question> questions43;
+        private List<Question> questions44;
+        private List<Question> questions45;
+        private List<Question> questions46;
+        private List<Question> questions47;
+        private List<Question> questions48;
 
         private int currentQuestionIndex = 0;
         private int score = 0;
@@ -176,6 +186,42 @@ namespace Черновик_памяти
                 new Question( "уксус cù(цу)", "醋"),
                 new Question( "соевый соус jiàngyóu(цзянъю)", "酱油"),
                 new Question( "перец чили làjiāo(лацзяо)", "辣椒"),
+                // ===== СЛАДОСТИ =====
+				new Question( "сладости (десерт) tián diǎn(тянь дянь)", "甜点"),
+                new Question( "конфета táng guǒ(тан го)", "糖果"),
+                new Question( "шоколад qiǎo kè lì(цяо кэ ли)", "巧克力"),
+                new Question( "печенье bǐng gān(бин гань)", "饼干"),
+                new Question( "торт dàn gāo(дань гао)", "蛋糕"),
+                new Question( "пирожное dàn gāo(дань гао)", "蛋糕"),
+                new Question( "мороженое bīng qí lín(бин ци линь)", "冰淇淋"),
+                new Question( "медовый пирог fēng mì dàn gāo(фэн ми дань гао)", "蜂蜜蛋糕"),
+                new Question( "рисовый пирог (няньгао) nián gāo(нянь гао)", "年糕"),
+                new Question( "мармелад guǒ dòng(го дун)", "果冻"),
+                new Question( "желе guǒ dòng(го дун)", "果冻"),
+                new Question( "пастила guǒ dān(го дань)", "果丹"),
+                new Question( "халва hā ěr wǎ(ха эр ва)", "哈尔瓦"),
+                new Question( "нуга niú gā táng(ню га тан)", "牛轧糖"),
+                new Question( "медовые конфеты mì táng(ми тан)", "蜜糖"),
+                new Question( "леденцы bàng bàng táng(бан бан тан)", "棒棒糖"),
+                new Question( "сахарная вата mián huā táng(мянь хуа тан)", "棉花糖"),
+                new Question( "шоколадный батончик qiǎo kè lì bàng(цяо кэ ли бан)", "巧克力棒"),
+
+                // ===== СУПЫ =====
+				new Question( "суп tāng(тан)", "汤"),
+                new Question( "бульон (мясной) ròu tāng(жоу тан)", "肉汤"),
+                new Question( "куриный бульон jī tāng(цзи тан)", "鸡汤"),
+                new Question( "рыбный суп yú tāng(юй тан)", "鱼汤"),
+                new Question( "овощной суп shū cài tāng(шу цай тан)", "蔬菜汤"),
+                new Question( "суп с лапшой miàn tāng(мянь тан)", "面汤"),
+                new Question( "суп с тофу dòu fu tāng(доу фу тан)", "豆腐汤"),
+                new Question( "суп с грибами mó gu tāng(мо гу тан)", "蘑菇汤"),
+                new Question( "кисло-острый суп suān là tāng(суань ла тан)", "酸辣汤"),
+                new Question( "суп с яйцом dàn huā tāng(дань хуа тан)", "蛋花汤"),
+                new Question( "уха yú tāng(юй тан)", "鱼汤"),
+                new Question( "борщ luó sòng tāng(ло сун тан)", "罗宋汤"),
+                new Question( "суп-лапша с говядиной niú ròu miàn(ню жоу мянь)", "牛肉面"),
+                new Question( "суп с вонтонами hún tun tāng(хунь тунь тан)", "馄饨汤"),
+                new Question( "суп с пельменями jiǎo zi tāng(цзяо цзы тан)", "饺子汤"),
 
                };
 
@@ -575,12 +621,49 @@ namespace Черновик_памяти
                 new Question( "чеснок suàn(суань)", "蒜"),
                 new Question( "имбирь jiāng(цзян)", "姜"),
                 new Question( "зелёный лук cōng(цун)", "葱"),
+                // ===== БЛЮДА ИЗ ЯИЦ =====
+				new Question( "яйцо jī dàn(цзи дань)", "鸡蛋"),
+                new Question( "куриное яйцо jī dàn(цзи дань)", "鸡蛋"),
+                new Question( "утиное яйцо yā dàn(я дань)", "鸭蛋"),
+                new Question( "перепелиное яйцо ān chún dàn(ань чунь дань)", "鹌鹑蛋"),
+                new Question( "яичница-глазунья jiān dàn(цзянь дань)", "煎蛋"),
+                new Question( "омлет dàn bǐng(дань бин)", "蛋饼"),
+                new Question( "яйцо-пашот shuǐ bō dàn(шуй бо дань)", "水波蛋"),
+                new Question( "варёное яйцо zhǔ dàn(чжу дань)", "煮蛋"),
+                new Question( "яйцо всмятку táng xīn dàn(тан синь дань)", "溏心蛋"),
+                new Question( "яйцо вкрутую quán shú dàn(цюань шу дань)", "全熟蛋"),
+                new Question( "яичный суп dàn huā tāng(дань хуа тан)", "蛋花汤"),
+                new Question( "яичный рулет dàn juǎn(дань цзюань)", "蛋卷"),
+                new Question( "яичный пирог dàn gāo(дань гао)", "蛋糕"),
+                new Question( "яичный блин dàn bǐng(дань бин)", "蛋饼"),
+                new Question( "солёное яйцо xián dàn(сянь дань)", "咸蛋"),
+                new Question( "столетнее яйцо (пидань) pí dàn(пи дань)", "皮蛋"),
+                new Question( "яйцо с чаем (чайное яйцо) chá yè dàn(ча е дань)", "茶叶蛋"),
+                new Question( "яйцо с помидорами xī hóng shì chǎo dàn(си хун ши чао дань)", "西红柿炒蛋"),
+                new Question( "яичница с зеленью cōng huā chǎo dàn(цун хуа чао дань)", "葱花炒蛋"),
+                new Question( "яйцо с луком-пореем jiǔ cài chǎo dàn(цзю цай чао дань)", "韭菜炒蛋"),
+                // ===== РИСОВЫЕ СЛАДОСТИ =====
+				new Question( "рисовый пирог (няньгао) nián gāo(нянь гао)", "年糕"),
+                new Question( "рисовые колобки (танъюань) tāng yuán(тан юань)", "汤圆"),
+                new Question( "рисовые шарики (юаньсяо) yuán xiāo(юань сяо)", "元宵"),
+                new Question( "рисовый пирог на пару (мигао) mǐ gāo(ми гао)", "米糕"),
+                new Question( "сладкий рисовый пудинг (бабаофань) bā bǎo fàn(ба бао фань)", "八宝饭"),
+                new Question( "рисовые конфеты (мальта) mài yá táng(май я тан)", "麦芽糖"),
+                new Question( "рисовое печенье (сэньбинь) xuě bǐng(сюэ бин)", "雪饼"),
+                new Question( "рисовые хлопья (гуацзы) guō bā(го ба)", "锅巴"),
+                new Question( "сладкая рисовая каша (чжоу) zhōu(чжоу)", "粥"),
+                new Question( "рисовый пудинг с манго (манго помло) máng guǒ nuò mǐ fàn(ман го но ми фань)", "芒果糯米饭"),
+                new Question( "клейкий рис с финиками zòng zi(цзун цзы)", "粽子"),
+                new Question( "рисовые шарики в сиропе (таншуй) táng shuǐ(тан шуй)", "糖水"),
+                new Question( "рисовый торт с османтусом guì huā gāo(гуй хуа гао)", "桂花糕"),
+                new Question( "рисовые конфеты с кунжутом zhī ma táng(чжи ма тан)", "芝麻糖"),
+                new Question( "рисовое мороженое mǐ bīng qí lín(ми бин ци линь)", "米冰淇淋"),
 
                };
                questions16 = new List<Question>
                {
                   // ===== НАПИТКИ =====
-                new Question( "вода shuǐ(шуй)", "水"),
+               				new Question( "вода shuǐ(шуй)", "水"),
                 new Question( "чай chá(ча)", "茶"),
                 new Question( "зелёный чай lǜchá(люйча)", "绿茶"),
                 new Question( "чёрный чай hóngchá(хунча)", "红茶"),
@@ -599,8 +682,6 @@ namespace Черновик_памяти
                 new Question( "напиток из сливы suānméitāng(суаньмэйтан)", "酸梅汤"),
                 new Question( "мёд fēngmì(фэнми)", "蜂蜜"),
                 new Question( "лёд bīng(бин)", "冰"),
-                new Question( "горячая вода rèshuǐ(жэшуй)", "热水"),
-                new Question( "холодная вода liángshuǐ(ляншуй)", "凉水"),
                 new Question( "чашка, стакан bēizi(бэйцзы)", "杯子"),
                 new Question( "чайник cháhú(чаху)", "茶壶"),
                 new Question( "винный сосуд jiǔhú(цзюху)", "酒壶"),
@@ -610,6 +691,39 @@ namespace Черновик_памяти
                 new Question( "ложка sháozi(шаоцзы)", "勺子"),
                 new Question( "нож dāo(дао)", "刀"),
                 new Question( "вилка chāzi(чацзы)", "叉子"),
+// ===== БЕЗАЛКОГОЛЬНЫЕ =====
+				new Question( "горячая вода rè shuǐ(жэ шуй)", "热水"),
+                new Question( "холодная вода liáng shuǐ(лян шуй)", "凉水"),
+                new Question( "кипяток kāi shuǐ(кай шуй)", "开水"),
+                new Question( "минеральная вода kuàng quán shuǐ(куан цюань шуй)", "矿泉水"),
+                new Question( "зелёный чай lǜ chá(люй ча)", "绿茶"),
+                new Question( "чёрный чай hóng chá(хун ча)", "红茶"),
+                new Question( "цветочный чай huā chá(хуа ча)", "花茶"),
+                new Question( "чай с молоком nǎi chá(най ча)", "奶茶"),
+                new Question( "пузырьковый чай (бабл-ти) zhēn zhū nǎi chá(чжэнь чжу най ча)", "珍珠奶茶"),
+                new Question( "кофе kā fēi(ка фэй)", "咖啡"),
+                new Question( "сок guǒ zhī(го чжи)", "果汁"),
+                new Question( "апельсиновый сок chéng zhī(чэн чжи)", "橙汁"),
+                new Question( "яблочный сок píng guǒ zhī(пин го чжи)", "苹果汁"),
+                new Question( "молоко niú nǎi(ню най)", "牛奶"),
+                new Question( "соевое молоко dòu jiāng(доу цзян)", "豆浆"),
+                new Question( "лимонад níng méng shuǐ(нин мэн шуй)", "柠檬水"),
+                new Question( "газировка qì shuǐ(ци шуй)", "汽水"),
+                new Question( "кола kě lè(кэ лэ)", "可乐"),
+                new Question( "спрайт xuě bì(сюэ би)", "雪碧"),
+                new Question( "энергетик néng liàng yǐn liào(нэн лян инь ляо)", "能量饮料"),
+
+// ===== АЛКОГОЛЬНЫЕ =====
+				new Question( "алкоголь jiǔ(цзю)", "酒"),
+                new Question( "вино (виноградное) pú tao jiǔ(пу тао цзю)", "葡萄酒"),
+                new Question( "красное вино hóng pú tao jiǔ(хун пу тао цзю)", "红葡萄酒"),
+                new Question( "белое вино bái pú tao jiǔ(бай пу тао цзю)", "白葡萄酒"),
+                new Question( "водка bái jiǔ(бай цзю)", "白酒"),
+                new Question( "рисовое вино mǐ jiǔ(ми цзю)", "米酒"),
+                new Question( "ликёр lì kǒu jiǔ(ли коу цзю)", "利口酒"),
+                new Question( "коктейль jī wěi jiǔ(цзи вэй цзю)", "鸡尾酒"),
+                new Question( "шампанское xiāng bīn(сян бинь)", "香槟"),
+                new Question( "саке qīng jiǔ(цин цзю)", "清酒"),
 
                };
                questions17 = new List<Question>
@@ -1223,8 +1337,419 @@ namespace Черновик_памяти
                 new Question( "Канун Нового года Chú xī(чу си)",    "除夕" ),
                 new Question( "Национальный день Китая Guó qìng jié(го цин цзе)",   "国庆节"),
 
+                new Question( "противостоять, конфликт (с зодиаком) chōng(чун)", "冲"),
+                new Question( "злая сила, негативное направление shà(ша)", "煞"),
+                new Question( "дух плода (защитник беременности) tāi shén(тай шэнь)", "胎神"),
+                new Question( "час удачи, время помощи (букв. час благородного человека) guì rén shí(гуй жэнь ши)", "贵人时"),
+
 
                };
+
+            questions39 = new List<Question>
+               {
+               
+// ===== МЕСТНЫЕ РОССИЙСКИЕ (исконные для северных широт) =====
+				new Question( "картофель tǔ dòu(ту доу)", "土豆"),
+                new Question( "свёкла tián cài(тянь цай)", "甜菜"),
+                new Question( "репа wú jīng(у цзин)", "芜菁"),
+                new Question( "редька luó bo(ло бо)", "萝卜"),
+                new Question( "капуста bái cài(бай цай)", "白菜"),
+                new Question( "лук репчатый cōng tóu(цун тоу)", "葱头"),
+                new Question( "чеснок dà suàn(да суань)", "大蒜"),
+                new Question( "морковь hú luó bo(ху ло бо)", "胡萝卜"),
+                new Question( "тыква nán guā(нань гуа)", "南瓜"),
+                new Question( "пастернак bái luó bo(бай ло бо)", "白萝卜"),
+                new Question( "хрен là gēn(ла гэнь)", "辣根"),
+                new Question( "щавель suān mó(суань мо)", "酸模"),
+
+// ===== МИРОВЫЕ / ЗАВЕЗЁННЫЕ =====
+				new Question( "кукуруза yù mǐ(юй ми)", "玉米"),
+                new Question( "огурец huáng guā(хуан гуа)", "黄瓜"),
+                new Question( "помидор xī hóng shì(си хун ши)", "西红柿"),
+                new Question( "гриб mó gu(мо гу)", "蘑菇"),
+                new Question( "баклажан qié zi(це цзы)", "茄子"),
+                new Question( "перец сладкий tián jiāo(тянь цзяо)", "甜椒"),
+                new Question( "перец чили là jiāo(ла цзяо)", "辣椒"),
+                new Question( "кабачок xī hú lu(си ху лу)", "西葫芦"),
+                new Question( "фасоль sì jì dòu(сы цзи доу)", "四季豆"),
+                new Question( "горох wān dòu(вань доу)", "豌豆"),
+                new Question( "брокколи xī lán huā(си лань хуа)", "西兰花"),
+                new Question( "цветная капуста cài huā(цай хуа)", "菜花"),
+
+// ===== КИТАЙСКИЕ / АЗИАТСКИЕ =====
+				new Question( "бокчой (пекинская капуста) qīng cài(цин цай)", "青菜"),
+                new Question( "пак-чой (китайская капуста) xiǎo bái cài(сяо бай цай)", "小白菜"),
+                new Question( "китайская брокколи (гайлан) jiè lán(цзе лань)", "芥蓝"),
+                new Question( "дайкон (белая редька) bái luó bo(бай ло бо)", "白萝卜"),
+                new Question( "ростки сои dòu yá(доу я)", "豆芽"),
+                new Question( "ростки маша dòu miáo(доу мяо)", "豆苗"),
+                new Question( "китайский лук (порей) jiǔ cài(цзю цай)", "韭菜"),
+                new Question( "салат (китайский) shēng cài(шэн цай)", "生菜"),
+                new Question( "шпинат bō cài(бо цай)", "菠菜"),
+                new Question( "сельдерей qín cài(цинь цай)", "芹菜"),
+                new Question( "бамбуковые побеги zhú sǔn(чжу сунь)", "竹笋"),
+                new Question( "лотосовый корень lián ǒu(лянь оу)", "莲藕"),
+                new Question( "водяной каштан tíng jì(тин цзи)", "荸荠"),
+                new Question( "китайская горькая тыква kǔ guā(ку гуа)", "苦瓜"),
+                new Question( "зимняя дыня (восковая тыква) dōng guā(дун гуа)", "冬瓜"),
+                new Question( "тыква-горлянка hú lu(ху лу)", "葫芦"),
+                new Question( "батат (сладкий картофель) hóng shǔ(хун шу)", "红薯"),
+                new Question( "таро (японский картофель) yù tou(юй тоу)", "芋头"),
+                new Question( "съедобные лилии bǎi hé(бай хэ)", "百合"),
+                new Question( "древесные грибы (муэр) mù ěr(му эр)", "木耳"),
+                new Question( "грибы шиитаке xiāng gū(сян гу)", "香菇"),
+                new Question( "энооки jīn zhēn gū(цзинь чжэнь гу)", "金针菇"),
+                new Question( "белый древесный гриб yín ěr(инь эр)", "银耳"),
+
+               };
+            questions40 = new List<Question>
+            {
+                // ===== ФРУКТЫ (местные / северные) =====
+				new Question( "яблоко píng guǒ(пин го)", "苹果"),
+                new Question( "груша lí(ли)", "梨"),
+                new Question( "слива lǐ zi(ли цзы)", "李子"),
+                new Question( "вишня yīng táo(ин тао)", "樱桃"),
+                new Question( "абрикос xìng(син)", "杏"),
+                new Question( "персик táo(тао)", "桃"),
+                new Question( "клубника cǎo méi(цао мэй)", "草莓"),
+                new Question( "малина fù pén zi(фу пэнь цзы)", "覆盆子"),
+                new Question( "смородина hēi jiā lún(хэй цзя лунь)", "黑加仑"),
+                new Question( "крыжовник cù lì(цу ли)", "醋栗"),
+
+// ===== ФРУКТЫ (тропические / мировые) =====
+				new Question( "банан xiāng jiāo(сян цзяо)", "香蕉"),
+                new Question( "апельсин chéng zi(чэн цзы)", "橙子"),
+                new Question( "мандарин jú zi(цзюй цзы)", "橘子"),
+                new Question( "лимон níng méng(нин мэн)", "柠檬"),
+                new Question( "лайм qīng níng(цин нин)", "青柠"),
+                new Question( "грейпфрут xī yòu(си ю)", "西柚"),
+                new Question( "виноград pú tao(пу тао)", "葡萄"),
+                new Question( "арбуз xī guā(си гуа)", "西瓜"),
+                new Question( "дыня tián guā(тянь гуа)", "甜瓜"),
+                new Question( "ананас bō luó(бо ло)", "菠萝"),
+                new Question( "манго máng guǒ(ман го)", "芒果"),
+                new Question( "папайя mù guā(му гуа)", "木瓜"),
+                new Question( "киви mí hóu táo(ми хоу тао)", "猕猴桃"),
+                new Question( "гранат shí liu(ши лю)", "石榴"),
+                new Question( "хурма shì zi(ши цзы)", "柿子"),
+                new Question( "инжир wú huā guǒ(у хуа го)", "无花果"),
+                new Question( "авокадо è lí(э ли)", "鳄梨"),
+                new Question( "кокос yē zi(е цзы)", "椰子"),
+
+// ===== ФРУКТЫ (китайские / азиатские) =====
+				new Question( "личи lì zhī(ли чжи)", "荔枝"),
+                new Question( "лонган lóng yǎn(лун янь)", "龙眼"),
+                new Question( "рамбутан hóng máo dān(хун мао дань)", "红毛丹"),
+                new Question( "дуриан liú lián(лю лянь)", "榴莲"),
+                new Question( "мушмула (локва) pí pá(пи па)", "枇杷"),
+                new Question( "ююба (китайский финик) zǎo(цзао)", "枣"),
+                new Question( "помело yòu zi(ю цзы)", "柚子"),
+                new Question( "кумкват jīn jú(цзинь цзюй)", "金橘"),
+                new Question( "мангостин shān zhú(шань чжу)", "山竹"),
+                new Question( "питайя (драконий фрукт) huǒ lóng guǒ(хо лун го)", "火龙果"),
+
+// ===== ЯГОДЫ =====
+				new Question( "черника lán méi(лань мэй)", "蓝莓"),
+                new Question( "голубика dù juān huā(ду цзюань хуа)", "杜鹃花"),
+                new Question( "ежевика hēi méi(хэй мэй)", "黑莓"),
+                new Question( "малина fù pén zi(фу пэнь цзы)", "覆盆子"),
+                new Question( "земляника (клубника) cǎo méi(цао мэй)", "草莓"),
+                new Question( "брусника hóng dòu yuè jú(хун доу юэ цзюй)", "红豆越橘"),
+                new Question( "клюква màn yuè jú(мань юэ цзюй)", "蔓越橘"),
+                new Question( "смородина hēi jiā lún(хэй цзя лунь)", "黑加仑"),
+                new Question( "крыжовник cù lì(цу ли)", "醋栗"),
+                new Question( "облепиха shā jí(ша цзи)", "沙棘"),
+                new Question( "рябина shān zhā(шань чжа)", "山楂"),
+                new Question( "шиповник méi guī guǒ(мэй гуй го)", "玫瑰果"),
+                new Question( "виноград pú tao(пу тао)", "葡萄"),
+                new Question( "арбуз xī guā(си гуа)", "西瓜"),
+                new Question( "дыня tián guā(тянь гуа)", "甜瓜"),
+
+
+            }; questions41 = new List<Question>
+            {
+                // ===== ЗЕЛЕНЬ =====
+				new Question( "зелёный лук cōng(цун)", "葱"),
+                new Question( "укроп shí luó(ши ло)", "莳萝"),
+                new Question( "петрушка xiāng cài(сян цай)", "香菜"),
+                new Question( "кинза (кориандр) xiāng cài(сян цай)", "香菜"),
+                new Question( "мята bò he(бо хэ)", "薄荷"),
+                new Question( "базилик luó lè(ло лэ)", "罗勒"),
+                new Question( "розмарин mí dié xiāng(ми де сян)", "迷迭香"),
+                new Question( "тимьян bǎi lǐ xiāng(бай ли сян)", "百里香"),
+                new Question( "шалфей shǔ wěi cǎo(шу вэй цао)", "鼠尾草"),
+                new Question( "тархун yīn chén(инь чэнь)", "茵陈"),
+                new Question( "зелёный лук-порей jiǔ cài(цзю цай)", "韭菜"),
+                new Question( "лук-шалот xiǎo cōng(сяо цун)", "小葱"),
+                new Question( "сельдерей qín cài(цинь цай)", "芹菜"),
+
+// ===== СПЕЦИИ (базовые) =====
+				new Question( "соль shí yán(ши янь)", "食盐"),
+                new Question( "сахар bái táng(бай тан)", "白糖"),
+                new Question( "чёрный перец hēi hú jiāo(хэй ху цзяо)", "黑胡椒"),
+                new Question( "белый перец bái hú jiāo(бай ху цзяо)", "白胡椒"),
+                new Question( "сычуаньский перец huā jiāo(хуа цзяо)", "花椒"),
+                new Question( "бадьян bā jiǎo(ба цзяо)", "八角"),
+                new Question( "корица guì pí(гуй пи)", "桂皮"),
+                new Question( "гвоздика dīng xiāng(дин сян)", "丁香"),
+                new Question( "лавровый лист xiāng yè(сян е)", "香叶"),
+                new Question( "куркума jiāng huáng(цзян хуан)", "姜黄"),
+                new Question( "имбирь shēng jiāng(шэн цзян)", "生姜"),
+                new Question( "чеснок dà suàn(да суань)", "大蒜"),
+                new Question( "ваниль xiāng cǎo(сян цао)", "香草"),
+                new Question( "кардамон dòu kòu(доу коу)", "豆蔻"),
+                new Question( "мускатный орех ròu dòu kòu(жоу доу коу)", "肉豆蔻"),
+                new Question( "паприка tián hóng jiāo fěn(тянь хун цзяо фэнь)", "甜红椒粉"),
+                new Question( "чили-порошок là jiāo fěn(ла цзяо фэнь)", "辣椒粉"),
+                new Question( "зира (кумин) zī rán(цзы жань)", "孜然"),
+                new Question( "горчица jiè mò(цзе мо)", "芥末"),
+                new Question( "уксус cù(цу)", "醋"),
+                new Question( "соевый соус jiàng yóu(цзян ю)", "酱油"),
+
+
+            }; questions42 = new List<Question>
+            {
+
+                // ===== ОРЕХИ И СЕМЕЧКИ =====
+				new Question( "грецкий орех hé tao(хэ тао)", "核桃"),
+                new Question( "миндаль xìng rén(син жэнь)", "杏仁"),
+                new Question( "арахис huā shēng(хуа шэн)", "花生"),
+                new Question( "кешью yāo guǒ(яо го)", "腰果"),
+                new Question( "фисташки kāi xīn guǒ(кай синь го)", "开心果"),
+                new Question( "фундук zhēn zi(чжэнь цзы)", "榛子"),
+                new Question( "кедровый орех sōng zǐ(сун цзы)", "松子"),
+                new Question( "семечки подсолнуха guā zǐ(гуа цзы)", "瓜子"),
+                new Question( "тыквенные семечки nán guā zǐ(нань гуа цзы)", "南瓜子"),
+                new Question( "семена лотоса lián zǐ(лянь цзы)", "莲子"),
+                new Question( "семена чиа qí yà zǐ(ци я цзы)", "奇亚籽"),
+                new Question( "кунжут zhī ma(чжи ма)", "芝麻"),
+
+// ===== СУХОФРУКТЫ =====
+				new Question( "изюм pú tao gān(пу тао гань)", "葡萄干"),
+                new Question( "чернослив xī méi gān(си мэй гань)", "西梅干"),
+                new Question( "курага xìng gān(син гань)", "杏干"),
+                new Question( "сушёные финики zǎo gān(цзао гань)", "枣干"),
+                new Question( "сушёные яблоки píng guǒ gān(пин го гань)", "苹果干"),
+                new Question( "сушёная груша lí gān(ли гань)", "梨干"),
+                new Question( "сушёная хурма shì bǐng(ши бин)", "柿饼"),
+                new Question( "сушёные бананы xiāng jiāo gān(сян цзяо гань)", "香蕉干"),
+                new Question( "сушёное манго máng guǒ gān(ман го гань)", "芒果干"),
+                new Question( "сушёная клюква màn yuè jú gān(мань юэ цзюй гань)", "蔓越橘干"),
+                new Question( "сушёная вишня yīng táo gān(ин тао гань)", "樱桃干"),
+                new Question( "сушёный инжир wú huā guǒ gān(у хуа го гань)", "无花果干"),
+                new Question( "сушёные персики táo gān(тао гань)", "桃干"),
+                new Question( "сушёные абрикосы xìng rén(син жэнь)", "杏仁"),
+
+
+            }; questions43 = new List<Question>
+            {
+
+                // ===== БОБОВЫЕ =====
+				new Question( "фасоль dòu(доу)", "豆"),
+                new Question( "соя dà dòu(да доу)", "大豆"),
+                new Question( "чечевица biǎn dòu(бянь доу)", "扁豆"),
+                new Question( "горох wān dòu(вань доу)", "豌豆"),
+                new Question( "нут (турецкий горох) yīng zuǐ dòu(ин цзуй доу)", "鹰嘴豆"),
+                new Question( "красная фасоль hóng dòu(хун доу)", "红豆"),
+                new Question( "чёрная фасоль hēi dòu(хэй доу)", "黑豆"),
+                new Question( "маш (бобы мунг) lǜ dòu(люй доу)", "绿豆"),
+                new Question( "белая фасоль bái dòu(бай доу)", "白豆"),
+                new Question( "фасоль адзуки hóng dòu(хун доу)", "红豆"),
+                new Question( "конские бобы cán dòu(цань доу)", "蚕豆"),
+                new Question( "арахис huā shēng(хуа шэн)", "花生"),
+
+// ===== КРУПЫ =====
+				new Question( "рис mǐ(ми)", "米"),
+                new Question( "рис (варёный) mǐ fàn(ми фань)", "米饭"),
+                new Question( "рис (клейкий) nuò mǐ(но ми)", "糯米"),
+                new Question( "рис (длиннозёрный) xiān mǐ(сянь ми)", "籼米"),
+                new Question( "рис (круглозёрный) jīng mǐ(цзин ми)", "粳米"),
+                new Question( "пшено xiǎo mǐ(сяо ми)", "小米"),
+                new Question( "пшеница xiǎo mài(сяо май)", "小麦"),
+                new Question( "овёс yàn mài(янь май)", "燕麦"),
+                new Question( "ячмень dà mài(да май)", "大麦"),
+                new Question( "гречка qiáo mài(цяо май)", "荞麦"),
+                new Question( "кукуруза yù mǐ(юй ми)", "玉米"),
+                new Question( "просо huáng mǐ(хуан ми)", "黄米"),
+                new Question( "сорго gāo liang(гао лян)", "高粱"),
+                new Question( "киноа lí mài(ли май)", "藜麦"),
+
+            }; questions44 = new List<Question>
+            {
+
+                // ===== МУКА =====
+				new Question( "мука (пшеничная) miàn fěn(мянь фэнь)", "面粉"),
+                new Question( "мука (рисовая) mǐ fěn(ми фэнь)", "米粉"),
+                new Question( "мука (кукурузная) yù mǐ fěn(юй ми фэнь)", "玉米粉"),
+                new Question( "мука (гречневая) qiáo mài fěn(цяо май фэнь)", "荞麦粉"),
+                new Question( "мука (овсяная) yàn mài fěn(янь май фэнь)", "燕麦粉"),
+                new Question( "мука (клейкая) nuò mǐ fěn(но ми фэнь)", "糯米粉"),
+                new Question( "мука (пшеничная высший сорт) jīng zhì miàn fěn(цзин чжи мянь фэнь)", "精致面粉"),
+                new Question( "отруби fū pí(фу пи)", "麸皮"),
+                new Question( "крахмал diàn fěn(дянь фэнь)", "淀粉"),
+
+// ===== ДРОЖЖИ И РАЗРЫХЛИТЕЛИ =====
+				new Question( "дрожжи jiào mǔ(цзяо му)", "酵母"),
+                new Question( "сухие дрожжи gān jiào mǔ(гань цзяо му)", "干酵母"),
+                new Question( "свежие дрожжи xiān jiào mǔ(сянь цзяо му)", "鲜酵母"),
+                new Question( "пищевая сода xiǎo sū dǎ(сяо су да)", "小苏打"),
+                new Question( "разрыхлитель pào dǎ fěn(пао да фэнь)", "泡打粉"),
+                new Question( "закваска (старое тесто) lǎo miàn(лао мянь)", "老面"),
+                new Question( "дрожжевое тесто fā miàn(фа мянь)", "发面"),
+                // ===== ВИДЫ ТЕСТА =====
+				new Question( "тесто (общее) miàn tuán(мянь туань)", "面团"),
+                new Question( "пресное тесто (без дрожжей) sǐ miàn(сы мянь)", "死面"),
+                new Question( "дрожжевое тесто fā miàn(фа мянь)", "发面"),
+                new Question( "слоёное тесто sū pí(су пи)", "酥皮"),
+                new Question( "пельменное тесто jiǎo zi pí(цзяо цзы пи)", "饺子皮"),
+                new Question( "тесто для лапши miàn tiáo(мянь тяо)", "面条"),
+                new Question( "тесто для паровых булочек bāo zi pí(бао цзы пи)", "包子皮"),
+                new Question( "тесто для блинчиков bǐng pí(бин пи)", "饼皮"),
+                new Question( "тесто для вонтонов hún tun pí(хунь тунь пи)", "馄饨皮"),
+                new Question( "рисовое тесто mǐ jiāng(ми цзян)", "米浆"),
+                new Question( "кукурузное тесто yù mǐ miàn(юй ми мянь)", "玉米面"),
+                new Question( "гречневое тесто qiáo mài miàn(цяо май мянь)", "荞麦面"),
+                new Question( "овсяное тесто yàn mài miàn(янь май мянь)", "燕麦面"),
+                new Question( "пшеничное тесто miàn fěn(мянь фэнь)", "面粉"),
+                new Question( "заварное тесто tāng miàn(тан мянь)", "汤面"),
+                new Question( "сдобное тесто tián miàn tuán(тянь мянь туань)", "甜面团"),
+                new Question( "тесто для пиццы pī sà bǐng pí(пи са бин пи)", "披萨饼皮"),
+                new Question( "тесто для хлеба miàn bāo tuán(мянь бао туань)", "面包团"),
+
+
+            }; questions45 = new List<Question>
+            {
+
+                // ===== СОУСЫ =====
+				new Question( "соевый соус jiàng yóu(цзян ю)", "酱油"),
+                new Question( "устричный соус háo yóu(хао ю)", "蚝油"),
+                new Question( "рыбный соус yú lù(юй лу)", "鱼露"),
+                new Question( "уксус cù(цу)", "醋"),
+                new Question( "рисовый уксус mǐ cù(ми цу)", "米醋"),
+                new Question( "чёрный уксус chén cù(чэнь цу)", "陈醋"),
+                new Question( "соус чили là jiāo jiàng(ла цзяо цзян)", "辣椒酱"),
+                new Question( "паста из чили (doubanjiang) dòu bàn jiàng(доу бань цзян)", "豆瓣酱"),
+                new Question( "кунжутная паста zhī ma jiàng(чжи ма цзян)", "芝麻酱"),
+                new Question( "арахисовая паста huā shēng jiàng(хуа шэн цзян)", "花生酱"),
+                new Question( "томатная паста xī hóng shì jiàng(си хун ши цзян)", "西红柿酱"),
+                new Question( "устричный соус háo yóu(хао ю)", "蚝油"),
+                new Question( "сладкий соус (из сои) tián miàn jiàng(тянь мянь цзян)", "甜面酱"),
+                new Question( "уксус с чили là cù(ла цу)", "辣醋"),
+                new Question( "соус хойсин hǎi xiān jiàng(хай сянь цзян)", "海鲜酱"),
+                new Question( "майонез dàn huáng jiàng(дань хуан цзян)", "蛋黄酱"),
+                new Question( "горчица jiè mò(цзе мо)", "芥末"),
+                new Question( "мед fēng mì(фэн ми)", "蜂蜜"),
+
+            }; questions46 = new List<Question>
+            {
+                // ===== МЯСО (общие категории) =====
+				new Question( "мясо ròu(жоу)", "肉"),
+                new Question( "говядина niú ròu(ню жоу)", "牛肉"),
+                new Question( "свинина zhū ròu(чжу жоу)", "猪肉"),
+                new Question( "курица (мясо) jī ròu(цзи жоу)", "鸡肉"),
+                new Question( "баранина yáng ròu(ян жоу)", "羊肉"),
+                new Question( "утка (мясо) yā ròu(я жоу)", "鸭肉"),
+                new Question( "рыба yú(юй)", "鱼"),
+                new Question( "индейка huǒ jī(хо цзи)", "火鸡"),
+                new Question( "кролик tù ròu(ту жоу)", "兔肉"),
+                new Question( "оленина lù ròu(лу жоу)", "鹿肉"),
+                new Question( "телятина xiǎo niú ròu(сяо ню жоу)", "小牛肉"),
+
+// ===== МЯСНЫЕ ЧАСТИ И СУБПРОДУКТЫ =====
+				new Question( "грудинка xiōng ròu(сюн жоу)", "胸肉"),
+                new Question( "окорок tuǐ ròu(туй жоу)", "腿肉"),
+                new Question( "лопатка jiān ròu(цзянь жоу)", "肩肉"),
+                new Question( "вырезка lǐ jǐ ròu(ли цзи жоу)", "里脊肉"),
+                new Question( "печень gān(гань)", "肝"),
+                new Question( "сердце xīn(синь)", "心"),
+                new Question( "почка shèn(шэнь)", "肾"),
+                new Question( "желудок wèi(вэй)", "胃"),
+                new Question( "язык shé(шэ)", "舌"),
+                new Question( "мозг nǎo(нао)", "脑"),
+                new Question( "кишки (требуха) cháng(чан)", "肠"),
+                new Question( "кожа (шкурка) pí(пи)", "皮"),
+                new Question( "кровь xuè(сюэ)", "血"),
+
+// ===== РЫБА И МОРЕПРОДУКТЫ =====
+				new Question( "рыба yú(юй)", "鱼"),
+                new Question( "морской окунь lú yú(лу юй)", "鲈鱼"),
+                new Question( "карп lǐ yú(ли юй)", "鲤鱼"),
+                new Question( "карась jì yú(цзи юй)", "鲫鱼"),
+                new Question( "лосось sān wén yú(сань вэнь юй)", "三文鱼"),
+                new Question( "тунец jīn qiāng yú(цзинь цян юй)", "金枪鱼"),
+                new Question( "треска xuě yú(сюэ юй)", "鳕鱼"),
+                new Question( "сельдь qīng yú(цин юй)", "青鱼"),
+                new Question( "скумбрия jiāo yú(цзяо юй)", "鲛鱼"),
+                new Question( "камбала píng yú(пин юй)", "平鱼"),
+                new Question( "угорь shàn yú(шань юй)", "鳝鱼"),
+                new Question( "креветка xiā(ся)", "虾"),
+                new Question( "краб páng xiè(пан се)", "螃蟹"),
+                new Question( "устрица shēng háo(шэн хао)", "生蚝"),
+                new Question( "мидия qīng kǒu(цин коу)", "青口"),
+                new Question( "гребешок bèi(бэй)", "贝"),
+                new Question( "кальмар yóu yú(ю юй)", "鱿鱼"),
+                new Question( "осьминог zhāng yú(чжан юй)", "章鱼"),
+                new Question( "морской огурец hǎi shēn(хай шэнь)", "海参"),
+                new Question( "морское ухо (абалон) bào yú(бао юй)", "鲍鱼"),
+                new Question( "морской ёж hǎi dǎn(хай дань)", "海胆"),
+                new Question( "медуза hǎi zhé(хай чжэ)", "海蜇"),
+                new Question( "икра yú zǐ(юй цзы)", "鱼籽"),
+
+
+            }; questions47 = new List<Question>
+            {
+
+                // ===== МОЛОЧНЫЕ ПРОДУКТЫ =====
+				new Question( "молоко niú nǎi(ню най)", "牛奶"),
+                new Question( "коровье молоко niú nǎi(ню най)", "牛奶"),
+                new Question( "козье молоко shān yáng nǎi(шань ян най)", "山羊奶"),
+                new Question( "соевое молоко dòu jiāng(доу цзян)", "豆浆"),
+                new Question( "йогурт suān nǎi(суань най)", "酸奶"),
+                new Question( "кефир kāi fēi ěr(кай фэй эр)", "开菲尔"),
+                new Question( "сметана suān nǎi yóu(суань най ю)", "酸奶油"),
+                new Question( "сливки nǎi yóu(най ю)", "奶油"),
+                new Question( "масло (сливочное) huáng yóu(хуан ю)", "黄油"),
+                new Question( "творог nǎi lào(най лао)", "奶酪"),
+                new Question( "сыр nǎi lào(най лао)", "奶酪"),
+                new Question( "твёрдый сыр yìng nǎi lào(ин най лао)", "硬奶酪"),
+                new Question( "мягкий сыр ruǎn nǎi lào(жуань най лао)", "软奶酪"),
+                new Question( "плавленый сыр zài zhì nǎi lào(цзай чжи най лао)", "再制奶酪"),
+                new Question( "мороженое (на молоке) nǎi yóu bīng qí lín(най ю бин ци линь)", "奶油冰淇淋"),
+                new Question( "сухое молоко tuō zhī nǎi fěn(то чжи най фэнь)", "脱脂奶粉"),
+                new Question( "сгущённое молоко liàn rǔ(лянь жу)", "炼乳"),
+
+            }; questions48 = new List<Question>
+            {
+// ===== СПОСОБЫ ПРИГОТОВЛЕНИЯ (дополнение) =====
+				new Question( "варить (в воде) zhǔ(чжу)", "煮"),
+                new Question( "жарить (на сковороде) chǎo(чао)", "炒"),
+                new Question( "жарить во фритюре zhá(чжа)", "炸"),
+                new Question( "жарить на сильном огне bào chǎo(бао чао)", "爆炒"),
+                new Question( "тушить (на медленном огне) dùn(дунь)", "炖"),
+                new Question( "тушить (в соусе) shāo(шао)", "烧"),
+                new Question( "готовить на пару zhēng(чжэн)", "蒸"),
+                new Question( "варить (в бульоне) áo(ао)", "熬"),
+                new Question( "мариновать yān(янь)", "腌"),
+                new Question( "коптить xūn(сюнь)", "熏"),
+                new Question( "сушить (в тени) liàng(лян)", "晾"),
+                new Question( "замочить (в воде) pào(пао)", "泡"),
+                new Question( "бланшировать (обдать кипятком) chāo shuǐ(чао шуй)", "焯水"),
+                new Question( "обжаривать до румяной корочки jiān zhì(цзянь чжи)", "煎至"),
+                new Question( "переворачивать (при жарке) fān miàn(фань мянь)", "翻面"),
+                new Question( "помешивать (быстро) bàn chǎo(бань чао)", "拌炒"),
+                new Question( "раскатать (тесто) gǎn(гань)", "擀"),
+                new Question( "растянуть (тесто) lā(ла)", "拉"),
+                new Question( "слепить (пельмени) bāo(бао)", "包"),
+                new Question( "завернуть (в листья) bāo(бао)", "包"),
+                new Question( "завязать (мешочек) dǎ jié(да цзе)", "打结"),
+                new Question( "охладить lěng què(лэн цюэ)", "冷却"),
+                new Question( "подогреть zhòng rè(чжун жэ)", "重热"),
+                new Question( "разогреть (в микроволновке) jiā rè(цзя жэ)", "加热"),
+                new Question( "снять пену piě qù fú mò(пе цюй фу мо)", "撇去浮沫"),
+                new Question( "сцедить (жидкость) lì gān(ли гань)", "沥干"),
+
+
+            };
 
             if (_mainForm.FindNodeByTag(_mainForm.treeView1.Nodes, 100001).Checked)
             {
@@ -1377,6 +1902,46 @@ namespace Черновик_памяти
             if (_mainForm.FindNodeByTag(_mainForm.treeView1.Nodes, 100026).Checked)
             {
                 allquestions.AddRange(questions38);
+            }
+            if (_mainForm.FindNodeByTag(_mainForm.treeView1.Nodes, 100027).Checked)
+            {
+                allquestions.AddRange(questions39);
+            }
+            if (_mainForm.FindNodeByTag(_mainForm.treeView1.Nodes, 100028).Checked)
+            {
+                allquestions.AddRange(questions40);
+            }
+            if (_mainForm.FindNodeByTag(_mainForm.treeView1.Nodes, 100029).Checked)
+            {
+                allquestions.AddRange(questions41);
+            }
+            if (_mainForm.FindNodeByTag(_mainForm.treeView1.Nodes, 100030).Checked)
+            {
+                allquestions.AddRange(questions42);
+            }
+            if (_mainForm.FindNodeByTag(_mainForm.treeView1.Nodes, 100031).Checked)
+            {
+                allquestions.AddRange(questions43);
+            }
+            if (_mainForm.FindNodeByTag(_mainForm.treeView1.Nodes, 100032).Checked)
+            {
+                allquestions.AddRange(questions44);
+            }
+            if (_mainForm.FindNodeByTag(_mainForm.treeView1.Nodes, 100033).Checked)
+            {
+                allquestions.AddRange(questions45);
+            }
+            if (_mainForm.FindNodeByTag(_mainForm.treeView1.Nodes, 100034).Checked)
+            {
+                allquestions.AddRange(questions46);
+            }
+            if (_mainForm.FindNodeByTag(_mainForm.treeView1.Nodes, 100035).Checked)
+            {
+                allquestions.AddRange(questions47);
+            }
+            if (_mainForm.FindNodeByTag(_mainForm.treeView1.Nodes, 100036).Checked)
+            {
+                allquestions.AddRange(questions48);
             }
 
             questions = new List<Question>(allquestions);

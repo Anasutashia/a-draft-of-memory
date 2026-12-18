@@ -43,6 +43,16 @@ namespace Черновик_памяти
             parentNode.Nodes.Add(new TreeNode("МЕДИЦИНА") { Tag = 100013 });
             parentNode.Nodes.Add(new TreeNode("СРАЖЕНИЯ") { Tag = 100014 });
             parentNode.Nodes.Add(new TreeNode("ЕДА (БЛЮДА)") { Tag = 100015 });
+            parentNode.Nodes.Add(new TreeNode("ОВОЩИ") { Tag = 100027 });
+            parentNode.Nodes.Add(new TreeNode("ФРУКТЫ И ЯГОДЫ") { Tag = 100028 });
+            parentNode.Nodes.Add(new TreeNode("ЗЕЛЕНЬ И СПЕЦИИ") { Tag = 100029 });
+            parentNode.Nodes.Add(new TreeNode("ОРЕХИ И СУХОФРУКТЫ") { Tag = 100030 });
+            parentNode.Nodes.Add(new TreeNode("БОБОВЫЕ И КРУПЫ") { Tag = 100031 });
+            parentNode.Nodes.Add(new TreeNode("МУКА И ВЫПЕЧКА") { Tag = 100032 });
+            parentNode.Nodes.Add(new TreeNode("СОУСЫ") { Tag = 100033 });
+            parentNode.Nodes.Add(new TreeNode("МЯСО И РЫБА") { Tag = 100034 });
+            parentNode.Nodes.Add(new TreeNode("МОЛОЧНЫЕ ПРОДУКТЫ") { Tag = 100035 });
+            parentNode.Nodes.Add(new TreeNode("СПОСОБЫ ПРИГОТОВЛЕНИЯ") { Tag = 100036 });
             parentNode.Nodes.Add(new TreeNode("НАПИТКИ") { Tag = 100016 });
             parentNode.Nodes.Add(new TreeNode("МУЗЫКА") { Tag = 100017 });
             parentNode.Nodes.Add(new TreeNode("РЕЛИГИЯ") { Tag = 100018 });
